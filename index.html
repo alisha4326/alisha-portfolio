@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Full Stack Developer Alisha Joseph featuring responsive web applications, programming skills, certifications, and practical development experience.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/aj_icon.png" type="image/png">
+    <title>Alisha Joseph's Portfolio</title>
+</head>
+
+<body>
+    <!---------- Day/Night Toggle ---------->    
+    <input class="theme-toggle" type="checkbox" id="theme">
+
+    <div class="page">
+
+        <!-------------------------------- HEADER SECTION -------------------------------->
+
+        <!-- Semantic header tag -->
+        <header class="header-outer">
+            <div class="header-inner">
+                <!-- Logo -->
+                <span>
+                    <a class="name" href="/index.html"> Alisha Joseph</a>
+                </span>                
+                        
+                <!-- Toggle UI -->
+                <label class="switch" for="theme">
+                    <span class="icon">☀️</span>
+                    <span class="track">
+                        <span class="thumb"></span>
+                    </span>
+                    <span class="icon">🌙</span>
+                </label>
+                
+                <!-- Navigation links -->
+                <nav class="nav-items">
+                    <a href="#home">Home</a> 
+                    <a href="#about">About</a> 
+                    <a href="#skills">Skills</a> 
+                    <a href="#projects">Services</a> 
+                    <a href="#contact">Contact</a> 
+                </nav>
+            </div>
+        </header>
+
+        <!--------------------------------- MAIN -------------------------------->
+        <main>
+
+            <!-------------------- HOME -------------------->   
+
+             <section class="section" id="home">
+                <div class="container home-flex">
+                    <div class="profile">
+                        <!-- Profile image -->
+                        <div class="profile-frame"><img class="profile-image" src="/images/profile_image1.png" alt="profile image 1"></div>
+                        <!-- Social icons -->
+                        <div class="social-icons">
+                            <a href="https://www.linkedin.com/in/alisha-joseph7" target="_blank"><img src="images/linkedin.png" alt="link to linkedin"></a>
+                            <a href="https://github.com/alisha4326" target="_blank"><img src="images/github.png" alt="link to github"></a>
+                            <a href="https://x.com/yanhea4ever" target="_blank"><img src="images/twitter.png" alt="link to twitter"></a>
+                            <a href="https://www.instagram.com/alishaa_joseph/" target="_blank"><img src="images/instagram.png" alt="link to instagram"></a>
+                        </div>
+                    </div>
+
+                    <!-- Heading -->
+                    <div class="heading">
+                        <h2>Hey, it's me Alisha!</h2>
+                        <!-- Intro text -->
+                        <p>Aspiring Full Stack Developer passionate about turning ideas into clean, creative, and user-friendly web experiences.
+                            <br> Thank you so much for visiting my portfolio!</p>
+                        <!-- Download resume button -->
+                        <a class="resume" href="files/Alisha Joseph Resume.pdf" target="_blank">Download Resume</a>
+                    </div>          
+                </div>
+            </section>
+
+            <!-------------------- ABOUT -------------------->
+
+            <section class="section" id="about">
+                <div class="container about-flex">
+                    <input type="checkbox" id="toggle">
+                    <div class="content">
+                        <!-- Heading -->
+                        <h2>About Me</h2>
+                        <!-- About content -->
+                        <p>Hi, I'm Alisha, an ECE graduate who found her interest in building for the web. I'm currently learning Full Stack Development with the MERN stack and enjoying the process of turning ideas into real, working websites.
+                            <span class="more">
+                                <br><br> I love problem-solving and figuring out how to make things cleaner, smarter, and more user-friendly. I strive to build impactful digital solutions that combine performance, usability, and thoughtful design.
+                                <br><br> I'm curious by nature and always excited to explore new technologies, improve my skills, and grow with every project I build. My goal is simple: keep learning, keep building, and create things that make an impact.
+                            </span>
+                            <!-- Read more button -->
+                            <label class="label" for="toggle"></label>   
+                        </p>
+                    </div>     
+                    <!-- Profile image    -->
+                    <img src="images/profile_image2.jpg" alt="profile image 2">
+                </div>
+            </section>
+            
+            <!-------------------- SKILLS -------------------->
+
+            <section class="section" id="skills">
+                <div class="container">
+                    <!-- Heading -->
+                    <h2>My Skills</h2>
+                    <div class="skills-grid">
+                            <!-- Linear Progress bar -->
+                            <div>HTML <div class="progress-bar"><div class="progress-fill" style="width: 80%;"><span class="progress-label">80%</span></div></div> </div>
+                            <div>CSS <div class="progress-bar"> <div class="progress-fill" style="width: 75%;"><span class="progress-label">75%</span></div></div></div>
+                            <div>Javascript <div class="progress-bar"> <div class="progress-fill" style="width: 60%;"><span class="progress-label">60%</span></div></div></div>
+                            <div>C++ <div class="progress-bar"> <div class="progress-fill" style="width: 65%;"><span class="progress-label">65%</span></div></div></div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-------------------- CERTIFICATIONS -------------------->
+
+             <section class="section" id="certifications">
+                <div class="container">
+                    <!-- Heading -->
+                    <h2>Certifications</h2>
+                    <div class="certifications-grid">
+                        <!-- 3 certifications and details -->
+                        <div>
+                            <strong>Introduction to Full Stack Development and Getting Started with Visual Studio Code</strong>
+                            <p>I successfully completed the "Introduction to Full Stack Development" course from Internshala Trainings, scoring 80% in the final assessment.</p>
+                            <!-- Open certificate button -->
+                            <a href="files/certificate-1.pdf" target="_blank">View certificate</a>
+                        </div>
+                        <div>
+                            <strong>Designing Web Pages Using HTML and CSS</strong>
+                            <p>I successfully completed the "Designing Web Pages Using HTML and CSS" course from Internshala Trainings, scoring 89% in the final assessment.</p>
+                            <a href="files/certificate-2.pdf" target="_blank">View certificate</a>
+                        </div>
+                        <div>
+                            <strong>Git and GitHub: Mastering Version Control </strong>
+                            <p>I successfully completed the "Git and GitHub: Mastering Version Control" course from Internshala Trainings, scoring 90% in the final assessment.</p>
+                            <a href="files/certificate-3.pdf" target="_blank">View certificate</a>
+                        </div>
+            
+                    </div>
+                </div>
+            </section>
+
+            <!-------------------- PROJECTS -------------------->
+
+            <section class="section" id="projects">
+                <div class="container">
+                    <!-- Heading -->
+                    <h2>Projects</h2>
+                    <div class="projects-grid">    
+                            <article class="card">  
+                                <!-- 6 Interactive and responsive cards -->
+                                <div>
+                                    <img src="images/portfolio.jpg" alt="Portfolio Website">                         
+                                    <div class="card-title"><a href="">Alisha Joseph's Portfolio Website</a></div>
+                                    <p class="card-content">A responsive personal website built with HTML and CSS to showcase skills, projects, and contact information with a clean professional design.</p>
+                                </div> 
+                            </article>
+                            <article class="card">                            
+                                <div>
+                                    <img src="images/weather-forecast.jpg" alt="Weather Forecast Application">
+                                    <div class="card-title">Weather Forecast Application (upcoming)</div>
+                                    <p class="card-content">A dynamic weather app that fetches real-time data from an API and updates the interface asynchronously for selected locations.</p>
+                                </div>
+                            </article>
+                            <article class="card">
+                                <div>
+                                    <img src="images/e-commerce.png" alt="ShoppyGlobe E-commerce Application">
+                                    <div class="card-title">ShoppyGlobe E-commerce Application (upcoming)</div>
+                                    <p class="card-content">A fully responsive React and Redux-powered e-commerce platform with dynamic product data, cart management, and seamless navigation.</p>
+                                </div>
+                            </article>
+                            <article class="card">
+                                <div>
+                                    <img src="images/youtube.jpg" alt="YouTube Clone">
+                                    <div class="card-title">YouTube Clone (upcoming)</div>
+                                    <p class="card-content">A MERN stack video-sharing platform featuring secure authentication, video uploads, user interactions, and personalized recommendations.</p>
+                                </div>
+                            </article>
+                            <article class="card">
+                                <div>
+                                    <img src="images/upcoming.jpg" alt="Upcoming Projects">
+                                    <div class="card-title">New Projects (upcoming)</div>
+                                    <p class="card-content">Innovative full-stack applications, focused on scalability, performance, and real-world problem solving.</p>
+                                </div>
+                            </article>
+                            <article class="card">
+                                <div>
+                                    <img src="images/upcoming.jpg" alt="Upcoming Projects">
+                                    <div class="card-title">New Projects (upcoming)</div>
+                                    <p class="card-content">Innovative full-stack applications, focused on scalability, performance, and real-world problem solving.</p>
+                                </div>
+                            </article>    
+                    </div>
+                </div>
+            </section>
+
+            <!-------------------- CONTACT -------------------->
+
+            <section class="section" id="contact">
+                <div class="container">
+                    <!-- Heading -->
+                    <h2>Contact</h2>
+                    <form action="#success" target="_blank">
+                        <div class="form">
+                            <!-- Name -->
+                            <label>
+                                <span>First Name</span>
+                                <input name="first-name" type="text" placeholder="First Name" required autocomplete="on">
+                            </label>
+                            <label>  
+                                <span>Last Name</span>                      
+                                <input name="last-name" type="text" placeholder="Last Name" required autocomplete="on">
+                            </label>
+                            <!-- Email -->
+                            <label>   
+                                <span>Email</span>                     
+                                <input name="e-mail" type="email" placeholder="you@example.com" required autocomplete="on">
+                            </label>
+                            <!-- Mobile -->
+                            <label>    
+                                <span>Mobile</span>                    
+                                <input name="mobile" type="tel"placeholder="+91 123 456 7890" required autocomplete="on">
+                            </label>
+                            <!-- Message -->
+                            <label class="message">    
+                                <span>Message</span>                    
+                                <textarea name="message" placeholder="Write your message..." rows="6" required style="overflow-y:auto;"></textarea>
+                            </label>
+                            <!-- Submit button -->
+                            <button type="submit">Send your message</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+        </main>  
+        
+        <!-------------------------------- FOOTER -------------------------------->
+        <!-- Semantic footer tag -->
+        <footer class="section">
+            <div class="footer">
+                <!-- Call button -->
+                <a id="call" href="tel:+917306663569"><img src="images/call.png" alt="click to call"></a>
+                <!-- Email button -->
+                <a id="email" href="mailto:alishajoseph1622@gmail.com"><img src="images/mail.png" alt="click to mail"></a>
+            </div>
+        </footer>
+    </div>
+      
+</body>
+</html>
